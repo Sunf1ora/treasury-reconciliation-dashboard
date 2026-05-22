@@ -1,0 +1,164 @@
+﻿ledger_id,transaction_id,ledger_date,account_id,account_name,department,ledger_category,direction,ledger_amount,voucher_id,posted_status,review_status
+L000008,T000034,2025-01-06,A007,Education Fund Account,Social Security Department,Project Fund Expenditure,outflow,164352,V000034,posted,not_reviewed
+L000011,T000004,2025-01-06,A009,Infrastructure Payment Account,Agriculture Department,Refund and Reversal,inflow,68557,V000004,pending,not_reviewed
+L000012,T000026,2025-01-07,A008,Health Project Fund Account,Social Security Department,Budget Expenditure,outflow,107235,V000026,pending,not_reviewed
+L000014,T000015,2025-01-07,A013,Year-end Settlement Account,Social Security Department,Budget Expenditure,outflow,153983,V000015,pending,reviewed
+L000017,T000028,2025-01-08,A013,Year-end Settlement Account,Urban Management Department,Project Fund Expenditure,outflow,70056,V000028,pending,reviewed
+L000026,T000042,2025-01-16,A003,Non-tax Revenue Collection Account,Agriculture Department,Project Fund Expenditure,outflow,178148,V000042,pending,reviewed
+L000028,T000017,2025-01-22,A012,Audit Adjustment Account,Infrastructure Department,Non-tax Revenue,inflow,122858,V000017,pending,reviewed
+L000031,T000023,2025-01-24,A001,Treasury Main Account,Culture and Tourism Department,Inter-fund Transfer,outflow,413002,V000023,posted,not_reviewed
+L000036,T000019,2025-01-25,A007,Education Fund Account,Environmental Protection Department,Budget Expenditure,outflow,155059,V000019,pending,reviewed
+L000038,T000050,2025-01-27,A008,Health Project Fund Account,Education Department,Year-end Settlement,inflow,329770,V000050,pending,not_reviewed
+L000052,T000063,2025-02-01,A001,Treasury Main Account,Emergency Management Department,Off-budget Fund Transfer,inflow,419678,V000063,posted,not_reviewed
+L000053,T000077,2025-02-02,A006,Social Security Transfer Account,Culture and Tourism Department,Off-budget Fund Transfer,inflow,181878,V000077,pending,reviewed
+L000054,T000095,2025-02-01,A008,Health Project Fund Account,Emergency Management Department,Non-tax Revenue,inflow,163417,V000095,pending,reviewed
+L000057,T000083,2025-02-05,A009,Infrastructure Payment Account,Urban Management Department,Temporary Holding,inflow,121496,V000083,pending,reviewed
+L000058,T000056,2025-02-03,A004,Off-budget Fund Account,Social Security Department,Temporary Holding,inflow,137600,V000056,pending,not_reviewed
+L000815,T000072,2025-02-07,A005,Special Fund Account,Urban Management Department,Budget Expenditure,outflow,231951,V000072,pending,needs_second_review
+L000066,T000071,2025-02-10,A007,Education Fund Account,Agriculture Department,Budget Expenditure,outflow,34153,,pending,reviewed
+L000067,T000061,2025-02-09,A012,Audit Adjustment Account,Culture and Tourism Department,Budget Expenditure,outflow,178518,V000061,pending,not_reviewed
+L000070,T000065,2025-02-13,A004,Off-budget Fund Account,Finance Bureau Internal Unit,Year-end Settlement,inflow,693927,V000065,posted,not_reviewed
+L000078,T000096,2025-02-17,A004,Off-budget Fund Account,Urban Management Department,Year-end Settlement,inflow,452845,V000096,posted,not_reviewed
+L000082,T000089,2025-02-19,A010,Temporary Holding Account,Infrastructure Department,Budget Expenditure,outflow,264883,V000089,pending,not_reviewed
+L000819,T000089,2025-02-19,A010,Temporary Holding Account,Infrastructure Department,Budget Expenditure,outflow,264883,V000089,pending,needs_second_review
+L000086,T000078,2025-02-24,A007,Education Fund Account,Transport Department,Refund and Reversal,inflow,30865,V000078,pending,not_reviewed
+L000092,T000092,2025-02-25,A004,Off-budget Fund Account,Health Department,Project Fund Expenditure,outflow,514071,V000092,pending,not_reviewed
+L000093,T000054,2025-02-27,A002,Budget Execution Payment Account,Infrastructure Department,Project Fund Expenditure,outflow,603020,V000054,posted,not_reviewed
+L000099,T000161,2025-03-02,A003,Non-tax Revenue Collection Account,Transport Department,Non-tax Revenue,inflow,109576,V000161,pending,reviewed
+L000102,T000148,2025-03-03,A011,Inter-fund Transfer Account,Culture and Tourism Department,Project Fund Expenditure,outflow,220963,V000148,posted,not_reviewed
+L000105,T000154,2025-03-04,A008,Health Project Fund Account,Finance Bureau Internal Unit,Budget Expenditure,outflow,256513,V000154,posted,not_reviewed
+L000108,T000127,2025-03-07,A002,Budget Execution Payment Account,Education Department,Non-tax Revenue,inflow,20563,V000127,pending,reviewed
+L000109,T000142,2025-03-05,A005,Special Fund Account,Education Department,Budget Expenditure,outflow,280337,V000142,posted,not_reviewed
+L000110,T000124,2025-03-07,A012,Audit Adjustment Account,Finance Bureau Internal Unit,Budget Expenditure,outflow,84324,V000124,posted,not_reviewed
+L000112,T000146,2025-03-07,A003,Non-tax Revenue Collection Account,Environmental Protection Department,Budget Expenditure,outflow,145703,V000146,pending,reviewed
+L000115,T000156,2025-03-07,A005,Special Fund Account,Transport Department,Non-tax Revenue,inflow,145146,V000156,posted,not_reviewed
+L000822,T000130,2025-03-10,A005,Special Fund Account,Transport Department,Budget Expenditure,outflow,21969,V000130,pending,needs_second_review
+L000824,TX_EXTRA_002,2025-03-11,A011,Inter-fund Transfer Account,Culture and Tourism Department,Off-budget Fund Transfer,inflow,205211,V000139,posted,not_reviewed
+L000829,TX_EXTRA_007,2025-03-10,A007,Education Fund Account,Finance Bureau Internal Unit,Non-tax Revenue,inflow,47913,V000155,posted,not_reviewed
+L000823,TX_EXTRA_001,2025-03-11,A010,Temporary Holding Account,Community Services Department,Year-end Settlement,outflow,356916,V000102,posted,not_reviewed
+L000133,T000167,2025-03-12,A005,Special Fund Account,Infrastructure Department,Budget Expenditure,outflow,197876,V000167,pending,not_reviewed
+L000135,T000159,2025-03-14,A004,Off-budget Fund Account,Social Security Department,Budget Expenditure,outflow,198148,V000159,posted,not_reviewed
+L000826,TX_EXTRA_004,2025-03-15,A002,Budget Execution Payment Account,Agriculture Department,Budget Expenditure,outflow,189631,V000115,posted,not_reviewed
+L000143,T000162,2025-03-19,A012,Audit Adjustment Account,Transport Department,Project Fund Expenditure,outflow,754590,V000162,posted,not_reviewed
+L000150,T000152,2025-03-22,A011,Inter-fund Transfer Account,Finance Bureau Internal Unit,Budget Expenditure,outflow,313894,V000152,posted,not_reviewed
+L000151,T000157,2025-03-20,A003,Non-tax Revenue Collection Account,Infrastructure Department,Refund and Reversal,inflow,44468,V000157,posted,not_reviewed
+L000152,T000169,2025-03-22,A008,Health Project Fund Account,Community Services Department,Budget Expenditure,outflow,139246,V000169,pending,not_reviewed
+L000156,T000153,2025-03-22,A009,Infrastructure Payment Account,Education Department,Project Fund Expenditure,outflow,506956,V000153,pending,not_reviewed
+L000159,T000140,2025-03-23,A003,Non-tax Revenue Collection Account,Agriculture Department,Budget Expenditure,outflow,108204,V000140,pending,reviewed
+L000161,T000129,2025-03-26,A007,Education Fund Account,Health Department,Year-end Settlement,inflow,681233,V000129,posted,not_reviewed
+L000818,T000221,2025-04-06,A002,Budget Execution Payment Account,Infrastructure Department,Budget Expenditure,outflow,46762,V000221,pending,needs_second_review
+L000184,T000182,2025-04-08,A005,Special Fund Account,Health Department,Off-budget Fund Transfer,inflow,258870,V000182,pending,reviewed
+L000185,T000224,2025-04-07,A011,Inter-fund Transfer Account,Community Services Department,Non-tax Revenue,inflow,108651,V000224,posted,not_reviewed
+L000191,T000217,2025-04-13,A012,Audit Adjustment Account,Health Department,Budget Expenditure,outflow,25744,V000217,pending,not_reviewed
+L000194,T000200,2025-04-15,A004,Off-budget Fund Account,Finance Bureau Internal Unit,Budget Expenditure,outflow,199526,V000200,pending,reviewed
+L000206,T000172,2025-04-22,A003,Non-tax Revenue Collection Account,Finance Bureau Internal Unit,Budget Expenditure,outflow,302017,V000172,posted,not_reviewed
+L000215,T000201,2025-04-26,A010,Temporary Holding Account,Social Security Department,Budget Expenditure,outflow,157888,V000201,posted,not_reviewed
+L000219,T000189,2025-04-27,A005,Special Fund Account,Health Department,Project Fund Expenditure,outflow,400808,V000189,posted,not_reviewed
+L000228,T000245,2025-05-06,A011,Inter-fund Transfer Account,Finance Bureau Internal Unit,Budget Expenditure,outflow,196743,V000245,posted,not_reviewed
+L000231,T000278,2025-05-05,A005,Special Fund Account,Health Department,Refund and Reversal,inflow,3813,V000278,pending,reviewed
+L000236,T000286,2025-05-06,A002,Budget Execution Payment Account,Health Department,Temporary Holding,inflow,23261,V000286,posted,not_reviewed
+L000246,T000271,2025-05-13,A004,Off-budget Fund Account,Urban Management Department,Budget Expenditure,outflow,265300,V000271,pending,not_reviewed
+L000251,T000268,2025-05-14,A007,Education Fund Account,Health Department,Temporary Holding,inflow,36400,V000268,posted,not_reviewed
+L000255,T000234,2025-05-19,A004,Off-budget Fund Account,Culture and Tourism Department,Budget Expenditure,outflow,309061,V000234,pending,reviewed
+L000259,T000283,2025-05-17,A012,Audit Adjustment Account,Finance Bureau Internal Unit,Budget Expenditure,outflow,102409,V000283,pending,not_reviewed
+L000267,T000251,2025-05-23,A013,Year-end Settlement Account,Agriculture Department,Non-tax Revenue,inflow,43870,V000251,pending,not_reviewed
+L000279,T000247,2025-05-29,A006,Social Security Transfer Account,Community Services Department,Year-end Settlement,outflow,299150,V000247,pending,reviewed
+L000282,T000231,2025-06-01,A004,Off-budget Fund Account,Urban Management Department,Off-budget Fund Transfer,inflow,438808,V000231,pending,not_reviewed
+L000285,T000264,2025-06-01,A011,Inter-fund Transfer Account,Finance Bureau Internal Unit,Refund and Reversal,inflow,32881,V000264,pending,not_reviewed
+L000292,T000289,2025-06-03,A013,Year-end Settlement Account,Culture and Tourism Department,Budget Expenditure,outflow,73173,V000289,pending,reviewed
+L000300,T000314,2025-06-11,A009,Infrastructure Payment Account,Transport Department,Inter-fund Transfer,outflow,390250,V000314,posted,not_reviewed
+L000816,T000334,2025-06-09,A012,Audit Adjustment Account,Social Security Department,Budget Expenditure,outflow,246256,V000334,pending,needs_second_review
+L000303,T000320,2025-06-12,A001,Treasury Main Account,Environmental Protection Department,Budget Expenditure,outflow,65541,V000320,pending,not_reviewed
+L000313,T000374,2025-06-13,A006,Social Security Transfer Account,Community Services Department,Budget Expenditure,outflow,348615,V000374,pending,not_reviewed
+L000315,T000371,2025-06-15,A001,Treasury Main Account,Social Security Department,Inter-fund Transfer,outflow,158261,V000371,posted,not_reviewed
+L000320,T000308,2025-06-16,A008,Health Project Fund Account,Urban Management Department,Budget Expenditure,outflow,114715,V000308,pending,reviewed
+L000817,T000308,2025-06-16,A008,Health Project Fund Account,Urban Management Department,Budget Expenditure,outflow,114715,V000308,pending,needs_second_review
+L000321,T000335,2025-06-18,A005,Special Fund Account,Health Department,Inter-fund Transfer,outflow,155639,V000335,pending,not_reviewed
+L000348,T000311,2025-06-22,A013,Year-end Settlement Account,Health Department,Project Fund Expenditure,outflow,227718,V000311,posted,not_reviewed
+L000821,T000300,2025-06-26,A003,Non-tax Revenue Collection Account,Social Security Department,Off-budget Fund Transfer,inflow,482063,V000300,pending,needs_second_review
+L000814,T000319,2025-06-27,A013,Year-end Settlement Account,Agriculture Department,Budget Expenditure,outflow,267908,V000319,pending,needs_second_review
+L000372,T000351,2025-06-30,A001,Treasury Main Account,Health Department,Project Fund Expenditure,outflow,197878,V000351,pending,reviewed
+L000376,T000359,2025-06-29,A003,Non-tax Revenue Collection Account,Transport Department,Budget Expenditure,outflow,114837,V000359,posted,not_reviewed
+L000387,T000421,2025-07-04,A011,Inter-fund Transfer Account,Culture and Tourism Department,Non-tax Revenue,inflow,42425,V000421,posted,not_reviewed
+L000391,T000435,2025-07-06,A013,Year-end Settlement Account,Infrastructure Department,Budget Expenditure,outflow,55897,V000435,posted,not_reviewed
+L000401,T000403,2025-07-11,A003,Non-tax Revenue Collection Account,Culture and Tourism Department,Non-tax Revenue,inflow,167730,V000403,pending,reviewed
+L000402,T000417,2025-07-12,A008,Health Project Fund Account,Agriculture Department,Non-tax Revenue,inflow,124682,V000417,posted,not_reviewed
+L000405,T000419,2025-07-14,A005,Special Fund Account,Culture and Tourism Department,Inter-fund Transfer,outflow,94694,V000419,pending,reviewed
+L000414,T000423,2025-07-19,A010,Temporary Holding Account,Urban Management Department,Non-tax Revenue,inflow,36105,V000423,posted,not_reviewed
+L000828,TX_EXTRA_006,2025-07-23,A010,Temporary Holding Account,Culture and Tourism Department,Temporary Holding,inflow,234440,V000392,posted,not_reviewed
+L000422,T000412,2025-07-23,A012,Audit Adjustment Account,Culture and Tourism Department,Off-budget Fund Transfer,outflow,276331,V000412,pending,reviewed
+L000820,T000429,2025-07-27,A013,Year-end Settlement Account,Finance Bureau Internal Unit,Inter-fund Transfer,inflow,334260,V000429,pending,needs_second_review
+L000436,T000439,2025-07-28,A011,Inter-fund Transfer Account,Education Department,Non-tax Revenue,inflow,103970,V000439,pending,not_reviewed
+L000439,T000431,2025-08-01,A010,Temporary Holding Account,Health Department,Refund and Reversal,inflow,8080,V000431,pending,reviewed
+L000441,T000458,2025-08-01,A008,Health Project Fund Account,Urban Management Department,Audit Adjustment,inflow,32406,V000458,posted,not_reviewed
+L000825,TX_EXTRA_003,2025-08-02,A008,Health Project Fund Account,Community Services Department,Budget Expenditure,outflow,57879,V000477,posted,not_reviewed
+L000444,T000447,2025-08-02,A013,Year-end Settlement Account,Transport Department,Year-end Settlement,outflow,474874,V000447,pending,not_reviewed
+L000446,T000461,2025-08-03,A006,Social Security Transfer Account,Emergency Management Department,Budget Expenditure,outflow,79164,V000461,pending,not_reviewed
+L000452,T000479,2025-08-09,A010,Temporary Holding Account,Environmental Protection Department,Temporary Holding,inflow,246770,V000479,posted,not_reviewed
+L000460,T000466,2025-08-14,A007,Education Fund Account,Emergency Management Department,Budget Expenditure,outflow,235657,V000466,posted,not_reviewed
+L000472,T000476,2025-08-17,A009,Infrastructure Payment Account,Finance Bureau Internal Unit,Year-end Settlement,outflow,267268,V000476,pending,reviewed
+L000477,T000445,2025-08-21,A004,Off-budget Fund Account,Agriculture Department,Non-tax Revenue,inflow,110315,V000445,pending,not_reviewed
+L000478,T000454,2025-08-23,A010,Temporary Holding Account,Social Security Department,Budget Expenditure,outflow,218153,V000454,posted,not_reviewed
+L000487,T000478,2025-08-26,A012,Audit Adjustment Account,Transport Department,Year-end Settlement,outflow,587749,,posted,not_reviewed
+L000489,T000465,2025-08-29,A002,Budget Execution Payment Account,Urban Management Department,Non-tax Revenue,inflow,111379,V000465,posted,not_reviewed
+L000495,T000464,2025-08-30,A009,Infrastructure Payment Account,Urban Management Department,Budget Expenditure,outflow,212537,V000464,pending,not_reviewed
+L000499,T000542,2025-09-03,A008,Health Project Fund Account,Environmental Protection Department,Off-budget Fund Transfer,outflow,277541,V000542,posted,not_reviewed
+L000514,T000585,2025-09-06,A010,Temporary Holding Account,Environmental Protection Department,Non-tax Revenue,inflow,179382,V000585,pending,not_reviewed
+L000518,T000548,2025-09-07,A006,Social Security Transfer Account,Infrastructure Department,Non-tax Revenue,inflow,17879,V000548,pending,reviewed
+L000522,T000532,2025-09-08,A011,Inter-fund Transfer Account,Health Department,Project Fund Expenditure,outflow,431382,V000532,posted,not_reviewed
+L000530,T000591,2025-09-11,A002,Budget Execution Payment Account,Transport Department,Project Fund Expenditure,outflow,691553,V000591,pending,not_reviewed
+L000532,T000513,2025-09-11,A006,Social Security Transfer Account,Urban Management Department,Inter-fund Transfer,outflow,78519,V000513,pending,reviewed
+L000537,T000565,2025-09-11,A007,Education Fund Account,Community Services Department,Inter-fund Transfer,inflow,154917,V000565,posted,not_reviewed
+L000540,T000512,2025-09-12,A009,Infrastructure Payment Account,Emergency Management Department,Budget Expenditure,outflow,69561,V000512,pending,reviewed
+L000545,T000546,2025-09-15,A008,Health Project Fund Account,Health Department,Temporary Holding,inflow,113863,V000546,posted,not_reviewed
+L000548,T000560,2025-09-16,A004,Off-budget Fund Account,Health Department,Budget Expenditure,outflow,253169,V000560,posted,not_reviewed
+L000549,T000570,2025-09-15,A007,Education Fund Account,Environmental Protection Department,Budget Expenditure,outflow,141070,V000570,posted,not_reviewed
+L000552,T000505,2025-09-16,A012,Audit Adjustment Account,Urban Management Department,Project Fund Expenditure,outflow,59472,V000505,posted,not_reviewed
+L000555,T000504,2025-09-19,A001,Treasury Main Account,Agriculture Department,Non-tax Revenue,inflow,97244,V000504,pending,not_reviewed
+L000559,T000567,2025-09-21,A007,Education Fund Account,Culture and Tourism Department,Year-end Settlement,outflow,160466,V000567,posted,not_reviewed
+L000830,TX_EXTRA_008,2025-09-20,A002,Budget Execution Payment Account,Social Security Department,Off-budget Fund Transfer,inflow,393649,V000553,posted,not_reviewed
+L000572,T000576,2025-09-24,A004,Off-budget Fund Account,Environmental Protection Department,Budget Expenditure,outflow,68113,V000576,posted,not_reviewed
+L000575,T000550,2025-09-27,A011,Inter-fund Transfer Account,Emergency Management Department,Project Fund Expenditure,outflow,65385,V000550,posted,not_reviewed
+L000576,T000514,2025-09-26,A005,Special Fund Account,Education Department,Off-budget Fund Transfer,inflow,392544,V000514,posted,not_reviewed
+L000581,T000502,2025-09-27,A012,Audit Adjustment Account,Social Security Department,Non-tax Revenue,inflow,173001,V000502,pending,reviewed
+L000591,T000582,2025-10-01,A010,Temporary Holding Account,Culture and Tourism Department,Budget Expenditure,outflow,104981,V000582,posted,not_reviewed
+L000598,T000601,2025-10-06,A005,Special Fund Account,Emergency Management Department,Project Fund Expenditure,outflow,560790,V000601,posted,not_reviewed
+L000604,T000598,2025-10-12,A007,Education Fund Account,Transport Department,Year-end Settlement,inflow,312533,V000598,pending,not_reviewed
+L000607,T000628,2025-10-12,A010,Temporary Holding Account,Health Department,Non-tax Revenue,inflow,130882,V000628,posted,not_reviewed
+L000612,T000625,2025-10-17,A002,Budget Execution Payment Account,Emergency Management Department,Non-tax Revenue,inflow,54228,V000625,posted,not_reviewed
+L000616,T000627,2025-10-17,A011,Inter-fund Transfer Account,Community Services Department,Budget Expenditure,outflow,198625,V000627,posted,not_reviewed
+L000620,T000624,2025-10-22,A007,Education Fund Account,Environmental Protection Department,Budget Expenditure,outflow,139498,V000624,posted,not_reviewed
+L000627,T000593,2025-10-23,A007,Education Fund Account,Culture and Tourism Department,Budget Expenditure,outflow,348345,V000593,pending,reviewed
+L000636,T000592,2025-10-29,A008,Health Project Fund Account,Social Security Department,Project Fund Expenditure,outflow,635581,V000592,posted,not_reviewed
+L000639,T000641,2025-10-29,A008,Health Project Fund Account,Environmental Protection Department,Budget Expenditure,outflow,249484,V000641,pending,reviewed
+L000641,T000626,2025-11-01,A004,Off-budget Fund Account,Agriculture Department,Temporary Holding,inflow,112153,V000626,posted,not_reviewed
+L000667,T000681,2025-11-15,A007,Education Fund Account,Community Services Department,Non-tax Revenue,inflow,46340,V000681,posted,not_reviewed
+L000827,TX_EXTRA_005,2025-11-15,A007,Education Fund Account,Community Services Department,Non-tax Revenue,inflow,46340,V000681,posted,not_reviewed
+L000671,T000691,2025-11-13,A004,Off-budget Fund Account,Environmental Protection Department,Temporary Holding,inflow,226351,V000691,posted,not_reviewed
+L000674,T000647,2025-11-15,A007,Education Fund Account,Health Department,Budget Expenditure,outflow,247650,V000647,pending,not_reviewed
+L000680,T000685,2025-11-17,A011,Inter-fund Transfer Account,Agriculture Department,Audit Adjustment,outflow,63694,V000685,posted,not_reviewed
+L000684,T000668,2025-11-21,A008,Health Project Fund Account,Social Security Department,Budget Expenditure,outflow,280123,V000668,pending,reviewed
+L000688,T000690,2025-11-23,A002,Budget Execution Payment Account,Environmental Protection Department,Budget Expenditure,outflow,157779,V000690,pending,not_reviewed
+L000691,T000689,2025-11-24,A006,Social Security Transfer Account,Health Department,Off-budget Fund Transfer,outflow,350991,V000689,posted,not_reviewed
+L000699,T000665,2025-11-30,A004,Off-budget Fund Account,Transport Department,Refund and Reversal,inflow,50926,V000665,posted,not_reviewed
+L000700,T000684,2025-11-29,A009,Infrastructure Payment Account,Environmental Protection Department,Budget Expenditure,outflow,70613,V000684,pending,not_reviewed
+L000712,T000809,2025-12-07,A007,Education Fund Account,Culture and Tourism Department,Budget Expenditure,outflow,246812,V000809,pending,reviewed
+L000716,T000778,2025-12-05,A004,Off-budget Fund Account,Social Security Department,Non-tax Revenue,inflow,176231,V000778,posted,not_reviewed
+L000718,T000790,2025-12-06,A010,Temporary Holding Account,Finance Bureau Internal Unit,Budget Expenditure,outflow,274809,V000790,pending,not_reviewed
+L000722,T000746,2025-12-08,A011,Inter-fund Transfer Account,Infrastructure Department,Non-tax Revenue,inflow,34960,V000746,pending,reviewed
+L000725,T000781,2025-12-07,A001,Treasury Main Account,Culture and Tourism Department,Off-budget Fund Transfer,outflow,379762,V000781,pending,reviewed
+L000813,T000728,2025-12-13,A012,Audit Adjustment Account,Finance Bureau Internal Unit,Inter-fund Transfer,inflow,487726,V000728,pending,needs_second_review
+L000734,T000796,2025-12-11,A006,Social Security Transfer Account,Health Department,Budget Expenditure,outflow,53298,V000796,pending,not_reviewed
+L000746,T000808,2025-12-13,A003,Non-tax Revenue Collection Account,Community Services Department,Project Fund Expenditure,outflow,284907,V000808,posted,not_reviewed
+L000758,T000777,2025-12-16,A011,Inter-fund Transfer Account,Emergency Management Department,Non-tax Revenue,inflow,78973,V000777,posted,not_reviewed
+L000764,T000752,2025-12-18,A009,Infrastructure Payment Account,Agriculture Department,Off-budget Fund Transfer,outflow,272718,V000752,posted,not_reviewed
+L000765,T000756,2025-12-19,A008,Health Project Fund Account,Community Services Department,Refund and Reversal,inflow,57048,V000756,posted,not_reviewed
+L000769,T000738,2025-12-18,A003,Non-tax Revenue Collection Account,Emergency Management Department,Inter-fund Transfer,inflow,224580,V000738,pending,reviewed
+L000777,T000705,2025-12-21,A006,Social Security Transfer Account,Infrastructure Department,Refund and Reversal,inflow,2565,V000705,posted,not_reviewed
+L000778,T000753,2025-12-21,A011,Inter-fund Transfer Account,Agriculture Department,Inter-fund Transfer,inflow,290888,V000753,posted,not_reviewed
+L000779,T000759,2025-12-21,A002,Budget Execution Payment Account,Environmental Protection Department,Budget Expenditure,outflow,263722,V000759,posted,not_reviewed
+L000781,T000780,2025-12-22,A011,Inter-fund Transfer Account,Social Security Department,Non-tax Revenue,inflow,128066,V000780,posted,not_reviewed
+L000782,T000715,2025-12-23,A011,Inter-fund Transfer Account,Finance Bureau Internal Unit,Off-budget Fund Transfer,inflow,93753,V000715,pending,reviewed
+L000786,T000806,2025-12-22,A003,Non-tax Revenue Collection Account,Transport Department,Project Fund Expenditure,outflow,675494,V000806,pending,reviewed
+L000807,T000798,2025-12-29,A013,Year-end Settlement Account,Culture and Tourism Department,Budget Expenditure,outflow,94779,V000798,posted,not_reviewed
+L000811,T000734,2025-12-31,A012,Audit Adjustment Account,Finance Bureau Internal Unit,Non-tax Revenue,inflow,31238,V000734,pending,not_reviewed

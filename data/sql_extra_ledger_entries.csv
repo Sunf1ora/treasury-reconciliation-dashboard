@@ -1,0 +1,9 @@
+﻿ledger_id,transaction_id,ledger_date,account_id,account_name,department,ledger_category,direction,ledger_amount,voucher_id,posted_status,review_status
+L000824,TX_EXTRA_002,2025-03-11,A011,Inter-fund Transfer Account,Culture and Tourism Department,Off-budget Fund Transfer,inflow,205211,V000139,posted,not_reviewed
+L000829,TX_EXTRA_007,2025-03-10,A007,Education Fund Account,Finance Bureau Internal Unit,Non-tax Revenue,inflow,47913,V000155,posted,not_reviewed
+L000823,TX_EXTRA_001,2025-03-11,A010,Temporary Holding Account,Community Services Department,Year-end Settlement,outflow,356916,V000102,posted,not_reviewed
+L000826,TX_EXTRA_004,2025-03-15,A002,Budget Execution Payment Account,Agriculture Department,Budget Expenditure,outflow,189631,V000115,posted,not_reviewed
+L000828,TX_EXTRA_006,2025-07-23,A010,Temporary Holding Account,Culture and Tourism Department,Temporary Holding,inflow,234440,V000392,posted,not_reviewed
+L000825,TX_EXTRA_003,2025-08-02,A008,Health Project Fund Account,Community Services Department,Budget Expenditure,outflow,57879,V000477,posted,not_reviewed
+L000830,TX_EXTRA_008,2025-09-20,A002,Budget Execution Payment Account,Social Security Department,Off-budget Fund Transfer,inflow,393649,V000553,posted,not_reviewed
+L000827,TX_EXTRA_005,2025-11-15,A007,Education Fund Account,Community Services Department,Non-tax Revenue,inflow,46340,V000681,posted,not_reviewed

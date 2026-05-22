@@ -1,0 +1,7 @@
+﻿check_name,exception_count,output_file
+missing_in_ledger,15,data/sql_missing_in_ledger.csv
+extra_ledger_entries,8,data/sql_extra_ledger_entries.csv
+amount_mismatches,20,data/sql_amount_mismatches.csv
+missing_vouchers,18,data/sql_missing_vouchers.csv
+duplicate_ledger_entries,10,data/sql_duplicate_ledger_entries.csv
+review_exceptions,163,data/sql_review_exceptions.csv

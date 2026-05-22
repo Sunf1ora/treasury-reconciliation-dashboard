@@ -1,0 +1,7 @@
+﻿exception_type,exception_priority,exception_count,total_display_amount
+Amount mismatch,High,20,3977837
+Missing in ledger,High,15,2345237
+Duplicate ledger entry,High,10,4996986
+Extra ledger entry,High,8,1531979
+Review exception,Medium,163,33766827
+Missing voucher,Medium,18,3898270

@@ -1,0 +1,19 @@
+﻿ledger_id,transaction_id,ledger_date,account_id,account_name,department,ledger_category,direction,ledger_amount,voucher_id,posted_status,review_status
+L000066,T000071,2025-02-10,A007,Education Fund Account,Agriculture Department,Budget Expenditure,outflow,34153,,pending,reviewed
+L000107,T000125,2025-03-05,A010,Temporary Holding Account,Urban Management Department,Non-tax Revenue,inflow,69674,,posted,reviewed
+L000196,T000226,2025-04-14,A002,Budget Execution Payment Account,Culture and Tourism Department,Inter-fund Transfer,inflow,438734,,posted,reviewed
+L000207,T000194,2025-04-21,A008,Health Project Fund Account,Environmental Protection Department,Inter-fund Transfer,outflow,432104,,posted,reviewed
+L000237,T000258,2025-05-07,A007,Education Fund Account,Emergency Management Department,Non-tax Revenue,inflow,47998,,posted,reviewed
+L000250,T000230,2025-05-15,A009,Infrastructure Payment Account,Environmental Protection Department,Budget Expenditure,outflow,136185,,posted,reviewed
+L000308,T000318,2025-06-12,A005,Special Fund Account,Environmental Protection Department,Year-end Settlement,outflow,215639,,posted,reviewed
+L000370,T000368,2025-06-27,A003,Non-tax Revenue Collection Account,Finance Bureau Internal Unit,Budget Expenditure,outflow,341898,,posted,reviewed
+L000373,T000296,2025-06-30,A010,Temporary Holding Account,Infrastructure Department,Temporary Holding,inflow,10717,,posted,reviewed
+L000395,T000406,2025-07-10,A005,Special Fund Account,Infrastructure Department,Budget Expenditure,outflow,285025,,posted,reviewed
+L000442,T000477,2025-08-02,A008,Health Project Fund Account,Community Services Department,Budget Expenditure,outflow,57879,,posted,reviewed
+L000487,T000478,2025-08-26,A012,Audit Adjustment Account,Transport Department,Year-end Settlement,outflow,587749,,posted,not_reviewed
+L000664,T000702,2025-11-10,A002,Budget Execution Payment Account,Infrastructure Department,Budget Expenditure,outflow,253731,,posted,reviewed
+L000666,T000677,2025-11-12,A012,Audit Adjustment Account,Education Department,Non-tax Revenue,inflow,61361,,posted,reviewed
+L000669,T000674,2025-11-13,A011,Inter-fund Transfer Account,Education Department,Non-tax Revenue,inflow,100852,,posted,reviewed
+L000670,T000678,2025-11-13,A004,Off-budget Fund Account,Health Department,Budget Expenditure,outflow,97256,,posted,reviewed
+L000697,T000697,2025-11-27,A007,Education Fund Account,Infrastructure Department,Project Fund Expenditure,outflow,423337,,posted,reviewed
+L000788,T000770,2025-12-23,A009,Infrastructure Payment Account,Finance Bureau Internal Unit,Project Fund Expenditure,outflow,303978,,posted,reviewed

@@ -1,0 +1,16 @@
+﻿transaction_id,date,account_id,account_name,department,transaction_type,direction,amount,voucher_id
+T000013,2025-01-23,A008,Health Project Fund Account,Social Security Department,off_budget_fund_transfer,inflow,187381,V000013
+T000010,2025-01-25,A001,Treasury Main Account,Culture and Tourism Department,off_budget_fund_transfer,outflow,438923,V000010
+T000038,2025-01-26,A004,Off-budget Fund Account,Transport Department,budget_execution_payment,outflow,174697,V000038
+T000149,2025-03-08,A013,Year-end Settlement Account,Culture and Tourism Department,project_fund_payment,outflow,106273,V000149
+T000175,2025-04-14,A012,Audit Adjustment Account,Infrastructure Department,budget_execution_payment,outflow,88926,V000175
+T000222,2025-04-17,A009,Infrastructure Payment Account,Urban Management Department,budget_execution_payment,outflow,100388,V000222
+T000364,2025-06-02,A008,Health Project Fund Account,Community Services Department,non_tax_revenue_collection,inflow,133180,V000364
+T000306,2025-06-08,A011,Inter-fund Transfer Account,Agriculture Department,off_budget_fund_transfer,outflow,108278,V000306
+T000348,2025-06-29,A010,Temporary Holding Account,Education Department,budget_execution_payment,outflow,329143,V000348
+T000416,2025-07-06,A007,Education Fund Account,Environmental Protection Department,temporary_holding,inflow,128680,V000416
+T000436,2025-07-27,A012,Audit Adjustment Account,Finance Bureau Internal Unit,refund,inflow,27279,V000436
+T000492,2025-08-24,A011,Inter-fund Transfer Account,Transport Department,refund,inflow,44462,V000492
+T000675,2025-11-07,A006,Social Security Transfer Account,Education Department,budget_execution_payment,outflow,321364,V000675
+T000670,2025-11-14,A009,Infrastructure Payment Account,Health Department,temporary_holding,inflow,106496,V000670
+T000724,2025-12-15,A004,Off-budget Fund Account,Agriculture Department,temporary_holding,inflow,49767,V000724

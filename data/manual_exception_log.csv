@@ -1,0 +1,97 @@
+﻿exception_type,transaction_id,ledger_id,description,expected_detection_method
+missing_in_ledger,T000364,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000010,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000013,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000436,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000670,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000149,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000348,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000222,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000038,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000416,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000675,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000175,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000306,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000492,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+missing_in_ledger,T000724,,Bank transaction exists but corresponding ledger entry was removed.,left join transactions to ledger_entries
+amount_mismatch,T000441,L000496,Ledger amount changed from 308763 to 304772.,compare transaction amount with ledger amount
+amount_mismatch,T000779,L000739,Ledger amount changed from 159177 to 160874.,compare transaction amount with ledger amount
+amount_mismatch,T000202,L000195,Ledger amount changed from 388252 to 392723.,compare transaction amount with ledger amount
+amount_mismatch,T000615,L000625,Ledger amount changed from 321411 to 316731.,compare transaction amount with ledger amount
+amount_mismatch,T000325,L000367,Ledger amount changed from 96402 to 99701.,compare transaction amount with ledger amount
+amount_mismatch,T000250,L000284,Ledger amount changed from 138042 to 137422.,compare transaction amount with ledger amount
+amount_mismatch,T000422,L000406,Ledger amount changed from 122478 to 127385.,compare transaction amount with ledger amount
+amount_mismatch,T000289,L000292,Ledger amount changed from 79500 to 73173.,compare transaction amount with ledger amount
+amount_mismatch,T000402,L000435,Ledger amount changed from 570610 to 571689.,compare transaction amount with ledger amount
+amount_mismatch,T000512,L000540,Ledger amount changed from 66015 to 69561.,compare transaction amount with ledger amount
+amount_mismatch,T000366,L000306,Ledger amount changed from 46777 to 49937.,compare transaction amount with ledger amount
+amount_mismatch,T000690,L000688,Ledger amount changed from 155174 to 157779.,compare transaction amount with ledger amount
+amount_mismatch,T000659,L000692,Ledger amount changed from 148381 to 149919.,compare transaction amount with ledger amount
+amount_mismatch,T000102,L000129,Ledger amount changed from 356916 to 349913.,compare transaction amount with ledger amount
+amount_mismatch,T000733,L000783,Ledger amount changed from 305455 to 301158.,compare transaction amount with ledger amount
+amount_mismatch,T000513,L000532,Ledger amount changed from 70755 to 78519.,compare transaction amount with ledger amount
+amount_mismatch,T000158,L000154,Ledger amount changed from 224366 to 221398.,compare transaction amount with ledger amount
+amount_mismatch,T000044,L000018,Ledger amount changed from 343673 to 350604.,compare transaction amount with ledger amount
+amount_mismatch,T000734,L000811,Ledger amount changed from 34882 to 31238.,compare transaction amount with ledger amount
+amount_mismatch,T000239,L000234,Ledger amount changed from 40808 to 47129.,compare transaction amount with ledger amount
+missing_voucher,T000677,L000666,Voucher ID removed. Original voucher ID was V000677.,filter ledger entries with missing voucher_id
+missing_voucher,T000368,L000370,Voucher ID removed. Original voucher ID was V000368.,filter ledger entries with missing voucher_id
+missing_voucher,T000697,L000697,Voucher ID removed. Original voucher ID was V000697.,filter ledger entries with missing voucher_id
+missing_voucher,T000125,L000107,Voucher ID removed. Original voucher ID was V000125.,filter ledger entries with missing voucher_id
+missing_voucher,T000478,L000487,Voucher ID removed. Original voucher ID was V000478.,filter ledger entries with missing voucher_id
+missing_voucher,T000477,L000442,Voucher ID removed. Original voucher ID was V000477.,filter ledger entries with missing voucher_id
+missing_voucher,T000702,L000664,Voucher ID removed. Original voucher ID was V000702.,filter ledger entries with missing voucher_id
+missing_voucher,T000230,L000250,Voucher ID removed. Original voucher ID was V000230.,filter ledger entries with missing voucher_id
+missing_voucher,T000770,L000788,Voucher ID removed. Original voucher ID was V000770.,filter ledger entries with missing voucher_id
+missing_voucher,T000258,L000237,Voucher ID removed. Original voucher ID was V000258.,filter ledger entries with missing voucher_id
+missing_voucher,T000674,L000669,Voucher ID removed. Original voucher ID was V000674.,filter ledger entries with missing voucher_id
+missing_voucher,T000194,L000207,Voucher ID removed. Original voucher ID was V000194.,filter ledger entries with missing voucher_id
+missing_voucher,T000071,L000066,Voucher ID removed. Original voucher ID was V000071.,filter ledger entries with missing voucher_id
+missing_voucher,T000296,L000373,Voucher ID removed. Original voucher ID was V000296.,filter ledger entries with missing voucher_id
+missing_voucher,T000406,L000395,Voucher ID removed. Original voucher ID was V000406.,filter ledger entries with missing voucher_id
+missing_voucher,T000318,L000308,Voucher ID removed. Original voucher ID was V000318.,filter ledger entries with missing voucher_id
+missing_voucher,T000226,L000196,Voucher ID removed. Original voucher ID was V000226.,filter ledger entries with missing voucher_id
+missing_voucher,T000678,L000670,Voucher ID removed. Original voucher ID was V000678.,filter ledger entries with missing voucher_id
+duplicate_ledger_entry,T000728,L000813,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+duplicate_ledger_entry,T000319,L000814,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+duplicate_ledger_entry,T000072,L000815,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+duplicate_ledger_entry,T000334,L000816,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+duplicate_ledger_entry,T000308,L000817,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+duplicate_ledger_entry,T000221,L000818,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+duplicate_ledger_entry,T000089,L000819,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+duplicate_ledger_entry,T000429,L000820,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+duplicate_ledger_entry,T000300,L000821,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+duplicate_ledger_entry,T000130,L000822,A duplicate ledger entry was created for the same transaction ID.,group ledger entries by transaction_id and count duplicates
+extra_ledger_entry,TX_EXTRA_001,L000823,Ledger entry exists but no corresponding bank transaction exists.,left join ledger_entries to transactions
+extra_ledger_entry,TX_EXTRA_002,L000824,Ledger entry exists but no corresponding bank transaction exists.,left join ledger_entries to transactions
+extra_ledger_entry,TX_EXTRA_003,L000825,Ledger entry exists but no corresponding bank transaction exists.,left join ledger_entries to transactions
+extra_ledger_entry,TX_EXTRA_004,L000826,Ledger entry exists but no corresponding bank transaction exists.,left join ledger_entries to transactions
+extra_ledger_entry,TX_EXTRA_005,L000827,Ledger entry exists but no corresponding bank transaction exists.,left join ledger_entries to transactions
+extra_ledger_entry,TX_EXTRA_006,L000828,Ledger entry exists but no corresponding bank transaction exists.,left join ledger_entries to transactions
+extra_ledger_entry,TX_EXTRA_007,L000829,Ledger entry exists but no corresponding bank transaction exists.,left join ledger_entries to transactions
+extra_ledger_entry,TX_EXTRA_008,L000830,Ledger entry exists but no corresponding bank transaction exists.,left join ledger_entries to transactions
+review_exception,T000684,L000700,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000004,L000011,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000153,L000156,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000335,L000321,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000167,L000133,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000251,L000267,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000591,L000530,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000464,L000495,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000585,L000514,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000790,L000718,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000796,L000734,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000092,L000092,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000445,L000477,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000271,L000246,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000217,L000191,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000056,L000058,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000078,L000086,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000647,L000674,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000374,L000313,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000231,L000282,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000089,L000082,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000439,L000436,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000320,L000303,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000283,L000259,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries
+review_exception,T000050,L000038,Ledger entry marked as pending and not reviewed.,filter pending or not_reviewed ledger entries

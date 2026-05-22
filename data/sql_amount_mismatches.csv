@@ -1,0 +1,21 @@
+﻿transaction_id,bank_transaction_date,ledger_date,account_id,account_name,department,transaction_type,direction,bank_amount,ledger_amount,amount_difference,bank_voucher_id,ledger_voucher_id,ledger_id
+T000044,2025-01-08,2025-01-08,A008,Health Project Fund Account,Emergency Management Department,budget_execution_payment,outflow,343673,350604,6931,V000044,V000044,L000018
+T000102,2025-03-11,2025-03-11,A010,Temporary Holding Account,Community Services Department,year_end_settlement,outflow,356916,349913,-7003,V000102,V000102,L000129
+T000158,2025-03-21,2025-03-21,A004,Off-budget Fund Account,Emergency Management Department,budget_execution_payment,outflow,224366,221398,-2968,V000158,V000158,L000154
+T000202,2025-04-14,2025-04-16,A012,Audit Adjustment Account,Agriculture Department,inter_fund_transfer,outflow,388252,392723,4471,V000202,V000202,L000195
+T000239,2025-05-06,2025-05-06,A001,Treasury Main Account,Community Services Department,budget_execution_payment,outflow,40808,47129,6321,V000239,V000239,L000234
+T000250,2025-05-31,2025-06-01,A012,Audit Adjustment Account,Transport Department,year_end_settlement,outflow,138042,137422,-620,V000250,V000250,L000284
+T000289,2025-06-03,2025-06-03,A013,Year-end Settlement Account,Culture and Tourism Department,budget_execution_payment,outflow,79500,73173,-6327,V000289,V000289,L000292
+T000366,2025-06-11,2025-06-13,A010,Temporary Holding Account,Community Services Department,non_tax_revenue_collection,inflow,46777,49937,3160,V000366,V000366,L000306
+T000325,2025-06-27,2025-06-27,A007,Education Fund Account,Transport Department,temporary_holding,inflow,96402,99701,3299,V000325,V000325,L000367
+T000422,2025-07-12,2025-07-14,A010,Temporary Holding Account,Finance Bureau Internal Unit,budget_execution_payment,outflow,122478,127385,4907,V000422,V000422,L000406
+T000402,2025-07-28,2025-07-30,A001,Treasury Main Account,Environmental Protection Department,project_fund_payment,outflow,570610,571689,1079,V000402,V000402,L000435
+T000441,2025-08-30,2025-08-30,A002,Budget Execution Payment Account,Environmental Protection Department,budget_execution_payment,outflow,308763,304772,-3991,V000441,V000441,L000496
+T000513,2025-09-11,2025-09-11,A006,Social Security Transfer Account,Urban Management Department,inter_fund_transfer,outflow,70755,78519,7764,V000513,V000513,L000532
+T000512,2025-09-12,2025-09-12,A009,Infrastructure Payment Account,Emergency Management Department,budget_execution_payment,outflow,66015,69561,3546,V000512,V000512,L000540
+T000615,2025-10-22,2025-10-23,A009,Infrastructure Payment Account,Emergency Management Department,budget_execution_payment,outflow,321411,316731,-4680,V000615,V000615,L000625
+T000690,2025-11-23,2025-11-23,A002,Budget Execution Payment Account,Environmental Protection Department,budget_execution_payment,outflow,155174,157779,2605,V000690,V000690,L000688
+T000659,2025-11-25,2025-11-25,A003,Non-tax Revenue Collection Account,Transport Department,budget_execution_payment,outflow,148381,149919,1538,V000659,V000659,L000692
+T000779,2025-12-12,2025-12-15,A007,Education Fund Account,Transport Department,temporary_holding,inflow,159177,160874,1697,V000779,V000779,L000739
+T000733,2025-12-22,2025-12-22,A007,Education Fund Account,Urban Management Department,year_end_settlement,inflow,305455,301158,-4297,V000733,V000733,L000783
+T000734,2025-12-31,2025-12-31,A012,Audit Adjustment Account,Finance Bureau Internal Unit,non_tax_revenue_collection,inflow,34882,31238,-3644,V000734,V000734,L000811

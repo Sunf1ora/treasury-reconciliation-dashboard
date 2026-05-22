@@ -1,0 +1,14 @@
+﻿account_id,account_name,bank_name,account_type,opening_balance,currency,status,risk_level
+A001,Treasury Main Account,Bank A,treasury,1250000,CNY,active,normal_review
+A002,Budget Execution Payment Account,Bank A,budget_payment,880000,CNY,active,normal_review
+A003,Non-tax Revenue Collection Account,Bank B,non_tax_revenue,760000,CNY,active,normal_review
+A004,Off-budget Fund Account,Bank B,off_budget,540000,CNY,active,higher_review_required
+A005,Special Fund Account,Bank C,special_fund,430000,CNY,active,normal_review
+A006,Social Security Transfer Account,Bank C,transfer,620000,CNY,active,normal_review
+A007,Education Fund Account,Bank D,special_fund,390000,CNY,active,normal_review
+A008,Health Project Fund Account,Bank D,project_fund,510000,CNY,active,normal_review
+A009,Infrastructure Payment Account,Bank E,budget_payment,970000,CNY,active,normal_review
+A010,Temporary Holding Account,Bank E,temporary_holding,210000,CNY,active,higher_review_required
+A011,Inter-fund Transfer Account,Bank F,inter_fund_transfer,330000,CNY,active,higher_review_required
+A012,Audit Adjustment Account,Bank F,audit_adjustment,150000,CNY,active,higher_review_required
+A013,Year-end Settlement Account,Bank G,year_end_settlement,680000,CNY,active,normal_review
